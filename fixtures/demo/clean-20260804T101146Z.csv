@@ -1,0 +1,15 @@
+company_name,domain,linkedin_url,location,source_vendor,source_query,pulled_at,domain_normalized,company_name_normalized
+Flowdeck,flowdeck.example,https://linkedin.com/company/flowdeck,"Toronto, CA",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,flowdeck.example,flowdeck
+Railgun Systems,railgun-systems.example,https://linkedin.com/company/railgun-systems,"Austin, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,railgun-systems.example,railgun systems
+Mosaic Health,mosaichealth.example,https://linkedin.com/company/mosaic-health,"Boston, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,mosaichealth.example,mosaic health
+Quambly,quambly.example,https://linkedin.com/company/quambly,"Berlin, DE",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,quambly.example,quambly
+Vectorlane Ltd,vectorlane.example,https://linkedin.com/company/vectorlane,"London, UK",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,vectorlane.example,vectorlane
+Kitefin Labs,kitefin.example,https://linkedin.com/company/kitefin-labs,"Vancouver, CA",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,kitefin.example,kitefin labs
+Copperline,copperline.example,,"Portland, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,copperline.example,copperline
+Draymore Analytics,draymore.example,https://linkedin.com/company/draymore-analytics,"New York, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,draymore.example,draymore analytics
+Solo Forge,soloforge.example,https://linkedin.com/in/sam-porter-soloforge,"Lisbon, PT",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,soloforge.example,solo forge
+Pixelnest Studio,pixelnest.example,https://linkedin.com/in/mia-tanaka-pixelnest,"Osaka, JP",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,pixelnest.example,pixelnest studio
+Lone Pine Apps,lonepineapps.example,,"Bozeman, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,lonepineapps.example,lone pine apps
+Fernwood Software,fernwood.example,https://linkedin.com/company/fernwood-software,"Dublin, IE",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,fernwood.example,fernwood software
+Ablecode Collective,ablecode.example,https://linkedin.com/company/ablecode,Remote,fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,ablecode.example,ablecode collective
+Harborlight Systems,harborlight.example,https://linkedin.com/company/harborlight-systems,"Oslo, NO",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z,harborlight.example,harborlight systems

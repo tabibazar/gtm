@@ -1,0 +1,21 @@
+company_name,domain,linkedin_url,location,source_vendor,source_query,pulled_at
+Flowdeck,flowdeck.example,https://linkedin.com/company/flowdeck,"Toronto, CA",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Flowdeck Inc,www.flowdeck.example,https://linkedin.com/company/flowdeck,"Toronto, CA",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Flowdeck,https://flowdeck.example/,,"Toronto, CA",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Railgun Systems,railgun-systems.example,https://linkedin.com/company/railgun-systems,"Austin, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Mosaic Health,mosaichealth.example,https://linkedin.com/company/mosaic-health,"Boston, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Quambly,quambly.example,https://linkedin.com/company/quambly,"Berlin, DE",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Vectorlane Ltd,vectorlane.example,https://linkedin.com/company/vectorlane,"London, UK",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Brightloom Robotics,,https://linkedin.com/company/brightloom-robotics,"Seattle, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+,stackfarm.example,,"Denver, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Oldco,oldco-domain-for-sale.example,,"Miami, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Nimbus Deploy,not a domain,,"Chicago, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Kitefin Labs,kitefin.example,https://linkedin.com/company/kitefin-labs,"Vancouver, CA",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Copperline,copperline.example,,"Portland, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Draymore Analytics,draymore.example,https://linkedin.com/company/draymore-analytics,"New York, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Solo Forge,soloforge.example,https://linkedin.com/in/sam-porter-soloforge,"Lisbon, PT",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Pixelnest Studio,pixelnest.example,https://linkedin.com/in/mia-tanaka-pixelnest,"Osaka, JP",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Lone Pine Apps,lonepineapps.example,,"Bozeman, US",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Fernwood Software,fernwood.example,https://linkedin.com/company/fernwood-software,"Dublin, IE",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Ablecode Collective,ablecode.example,https://linkedin.com/company/ablecode,"Remote",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z
+Harborlight Systems,harborlight.example,https://linkedin.com/company/harborlight-systems,"Oslo, NO",fixture,fixture: fake 20 row seed,2026-08-04T00:00:00Z

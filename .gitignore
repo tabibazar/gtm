@@ -1,0 +1,12 @@
+# Secrets: everything reads from env, nothing lands in the repo
+.env
+.mcp.json
+
+# Pipeline checkpoints stay local (lead PII). Fixtures are committed.
+data/**/*.csv
+data/**/*.md
+!data/**/.gitkeep
+
+__pycache__/
+*.pyc
+.DS_Store
